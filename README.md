@@ -47,4 +47,4 @@
 
 [Rasm](https://savecodee.github.io/rasm/) · [Whiteboard](https://savecodee.github.io/whiteboard/) · [Kanban](https://savecodee.github.io/kanban/) · [Diagram](https://savecodee.github.io/diagram/)
 
-Draw, plan and organize in Arabic. Rasm is an unlimited zoomable canvas: share its link and draw together live. Whiteboard, Kanban and Diagram keep data in this browser only, with no account.
+Draw, plan and organize in Arabic. Rasm is an installable drawing app on an unlimited zoomable canvas, with text, images, layers and a fullscreen mode: share its link and draw together live. Whiteboard, Kanban and Diagram keep data in this browser only, with no account.
