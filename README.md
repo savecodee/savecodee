@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Ahmed Gehad - Arabic-first landing pages and web apps">
+<img src="assets/banner.svg" width="100%" alt="Ahmed Gehad - Arabic-first landing pages and web apps">
 
 <img src="assets/d_about.svg" width="100%" alt="">
-<img src="assets/about.svg" width="100%" alt="About Ahmed">
+<img src="assets/terminal.svg" width="100%" alt="About Ahmed">
 
 <img src="assets/d_work.svg" width="100%" alt="">
 <a href="https://savecodee.github.io/Landingpage/"><img src="assets/feat1.svg" width="49%" alt="Landing page demos"></a>
@@ -28,7 +28,7 @@
 <img src="assets/status.svg" width="100%" alt="Stats">
 
 <img src="assets/d_support.svg" width="100%" alt="">
-<a href="https://ipn.eg/S/ahmeddgegadd/instapay/6yqSoB"><img src="assets/support.svg" width="480" alt="Support me"></a>
+<a href="https://ipn.eg/S/ahmeddgegadd/instapay/6yqSoB"><img src="assets/donate.svg" width="480" alt="Support me"></a>
 
 <br>
 
