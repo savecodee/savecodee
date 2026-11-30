@@ -1,31 +1,39 @@
-<p align="center">
-  <img src="assets/header.svg" alt="savecodee - crafting Arabic-first landing pages and web apps" width="100%">
-</p>
+<div align="center">
 
-## Hi, I'm Ahmed
+<img src="assets/header.svg" width="100%" alt="Ahmed Gehad - Arabic-first landing pages and web apps">
 
-I build **Arabic-first landing pages and web apps**: clean design, fast load times, and a user experience that turns visitors into buyers. Full vibe-coding workflow: idea, design, code, deploy.
+<img src="assets/d_about.svg" width="100%" alt="">
+<img src="assets/about.svg" width="100%" alt="About Ahmed">
 
-## Featured work
+<img src="assets/d_work.svg" width="100%" alt="">
+<a href="https://savecodee.github.io/Landingpage/"><img src="assets/feat1.svg" width="49%" alt="Landing page demos"></a>
+<a href="https://nike-slides-eg-3269.surge.sh"><img src="assets/feat2.svg" width="49%" alt="Slides shop"></a>
+<br>
+<a href="https://github.com/savecodee/Landingpage"><img src="assets/card1.svg" width="32%" alt="Landingpage"></a>
+<a href="https://github.com/savecodee/routine"><img src="assets/card2.svg" width="32%" alt="routine"></a>
+<a href="https://github.com/savecodee/sukoon"><img src="assets/card3.svg" width="32%" alt="sukoon"></a>
+<a href="https://github.com/savecodee/qalam"><img src="assets/card4.svg" width="32%" alt="qalam"></a>
+<a href="https://github.com/savecodee/false-path"><img src="assets/card5.svg" width="32%" alt="false-path"></a>
+<a href="https://github.com/savecodee/digital-bottle"><img src="assets/card6.svg" width="32%" alt="digital-bottle"></a>
+<a href="https://github.com/savecodee/guest-ledger"><img src="assets/card7.svg" width="32%" alt="guest-ledger"></a>
+<a href="https://github.com/savecodee/manara"><img src="assets/card8.svg" width="32%" alt="manara"></a>
+<a href="https://github.com/savecodee/summitaa-roofing"><img src="assets/card9.svg" width="32%" alt="summitaa-roofing"></a>
 
-| Project | What it is | Live |
-| --- | --- | --- |
-| **Landingpage** | Arabic RTL product landing page with a quick-checkout form, no frameworks | [demo](https://savecodee.github.io/Landingpage/) |
-| **Routine (روتيني)** | Daily routine tracker PWA, Arabic/English, offline-first, local data only | [demo](https://rwtn-0b6ead126ef1.surge.sh) |
-| **summitaa-roofing** | Roofing company landing page (TypeScript) | — |
-| **sukoon** | Arabic pomodoro timer with a tree that grows as you focus | — |
-| **qalam** | Two people writing the same page at the same time | — |
+<a href="https://savecodee.github.io/Landingpage/examples.html"><b>Browse all landing page demos</b></a>
 
-## Toolbox
+<img src="assets/d_stack.svg" width="100%" alt="">
+<img src="assets/stack.svg" width="100%" alt="Tech stack">
 
-`HTML` `CSS` `JavaScript` `TypeScript` `PWA` `RTL Design` `Vanilla JS`
+<img src="assets/d_term.svg" width="100%" alt="">
+<img src="assets/status.svg" width="100%" alt="Stats">
 
-## Work with me
+<img src="assets/d_support.svg" width="100%" alt="">
+<a href="https://ipn.eg/S/ahmeddgegadd/instapay/6yqSoB"><img src="assets/support.svg" width="480" alt="Support me"></a>
 
-Need a landing page or a web app for your project? Message me on WhatsApp: [01064177487](https://wa.me/201064177487)
+<br>
 
-<p align="center">
-  <a href="https://ipn.eg/S/ahmeddgegadd/instapay/6yqSoB">
-    <img src="assets/support.svg" alt="Support me" width="260">
-  </a>
-</p>
+<b>Need a landing page or web app?</b> <a href="https://wa.me/201064177487">Message me on WhatsApp</a>
+
+<img src="assets/footer.svg" width="100%" alt="">
+
+</div>
