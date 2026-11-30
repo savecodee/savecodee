@@ -23,6 +23,8 @@
 
 <a href="https://savecodee.github.io/Landingpage/projects.html"><b>Open the full portfolio page</b></a> | <a href="https://savecodee.github.io/Landingpage/examples.html"><b>Browse all landing page demos</b></a>
 
+<a href="https://savecodee.github.io/Landingpage/projects.html"><b>Portfolio (EN / AR)</b></a> | <a href="https://savecodee.github.io/false-path/"><b>Play False Path</b></a> | <a href="https://savecodee.github.io/Landingpage/sukoon-showcase.html">Sukoon</a> | <a href="https://savecodee.github.io/Landingpage/qalam-showcase.html">Qalam</a> | <a href="https://savecodee.github.io/Landingpage/manara-showcase.html">Manara</a> | <a href="https://savecodee.github.io/Landingpage/guest-ledger-showcase.html">Guest Ledger</a> | <a href="https://savecodee.github.io/Landingpage/digital-bottle-showcase.html">Digital Bottle</a>
+
 <img src="assets/d_stack.svg" width="100%" alt="">
 <img src="assets/stack.svg" width="100%" alt="Tech stack">
 
