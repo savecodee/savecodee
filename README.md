@@ -9,6 +9,8 @@
 <a href="https://savecodee.github.io/Landingpage/"><img src="assets/feat1.svg" width="49%" alt="Landing page demos"></a>
 <a href="https://nike-slides-eg-3269.surge.sh"><img src="assets/feat2.svg" width="49%" alt="Slides shop"></a>
 <br>
+<a href="https://savecodee.github.io/Landingpage/projects.html"><b>Open the full portfolio page</b></a>
+<br>
 <a href="https://github.com/savecodee/Landingpage"><img src="assets/card1.svg" width="32%" alt="Landingpage"></a>
 <a href="https://github.com/savecodee/routine"><img src="assets/card2.svg" width="32%" alt="routine"></a>
 <a href="https://github.com/savecodee/sukoon"><img src="assets/card3.svg" width="32%" alt="sukoon"></a>
@@ -19,7 +21,7 @@
 <a href="https://github.com/savecodee/manara"><img src="assets/card8.svg" width="32%" alt="manara"></a>
 <a href="https://github.com/savecodee/summitaa-roofing"><img src="assets/card9.svg" width="32%" alt="summitaa-roofing"></a>
 
-<a href="https://savecodee.github.io/Landingpage/examples.html"><b>Browse all landing page demos</b></a>
+<a href="https://savecodee.github.io/Landingpage/projects.html"><b>Open the full portfolio page</b></a> | <a href="https://savecodee.github.io/Landingpage/examples.html"><b>Browse all landing page demos</b></a>
 
 <img src="assets/d_stack.svg" width="100%" alt="">
 <img src="assets/stack.svg" width="100%" alt="Tech stack">
