@@ -41,3 +41,10 @@
 <img src="assets/footer.svg" width="100%" alt="">
 
 </div>
+
+
+### New local-first apps
+
+[Rasm](https://savecodee.github.io/rasm/) · [Whiteboard](https://savecodee.github.io/whiteboard/) · [Kanban](https://savecodee.github.io/kanban/) · [Diagram](https://savecodee.github.io/diagram/)
+
+Draw, plan and organize in Arabic. Data stays in this browser on this device, with no account or cross-device sync.
